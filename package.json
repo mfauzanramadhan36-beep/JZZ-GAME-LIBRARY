@@ -1,8 +1,8 @@
 {
-  "name": "game-library",
-  "version": "2.6.0",
-  "description": "Library game bergaya PlayStation (v2.0 Natural)",
-  "main": "main.js",
-  "scripts": { "start": "electron ." },
-  "devDependencies": { "electron": "^33.2.0" }
+  "name": "jzz-chat-server",
+  "version": "1.0.0",
+  "description": "Server penghubung chat untuk JZZ Game Library",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
 }
