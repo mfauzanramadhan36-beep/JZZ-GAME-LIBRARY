@@ -1,50 +1,40 @@
-[README.md](https://github.com/user-attachments/files/35558756/README.md)
+[README.md](https://github.com/user-attachments/files/35558811/README.md)
 # JZZ Game Library
 
-Library game bergaya PlayStation untuk Windows. Semua game kamu ada di satu tempat, lengkap dengan chat antar pemain, pemutar musik, dan perintah suara.
+A PlayStation-style game library for Windows. All your games in one place, with player chat, a music player, and voice commands.
 
-![Versi](https://img.shields.io/badge/versi-2.6.0-2a6df4) ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0a1230) ![Electron](https://img.shields.io/badge/Electron-33-47848f)
+Version 2.6.0 · Windows 10/11 · Built with Electron 33
 
-## Tampilan
+## Features
 
-![Layar pembuka](screenshots/01-layar-pembuka.png)
+- **Main menu**: Home, Library, Media, Music, Trophies, and Statistics, with keyboard shortcuts (arrow keys, `Enter`, `/` to search, `F` to favorite).
+- **Game library** with a console-style look: favorites, sorting by last played, and automatic covers taken from game icons.
+- **Steam and Epic Games**: installed games are read from the launcher and started through the original launcher. The app only reads launcher files and never writes to them.
+- **Game page**: store info, DLC, trailers, screenshots, news, and patch notes from the public Steam API. Results are cached so they still show offline.
+- **Player chat**: on the same Wi-Fi with no server and no code, or over the internet with your own server.
+- **Media**: quick access to YouTube, TikTok, Google, Twitch, YouTube Music, Discord, WhatsApp, Instagram, and SoundCloud, with a search box and recently opened history.
+- **Music player**: reads title, artist, album, and cover art from MP3, FLAC, and M4A files.
+- **Voice commands**: press `V` or `Ctrl+Alt+V`.
+- **Intro screen** in console style with animation and music. It can be turned off in Settings.
+- **Safe data**: the library is written atomically, with a `.bak` copy and daily backups for automatic recovery if a file gets corrupted.
 
-![Beranda](screenshots/02-beranda.png)
+## Installation
 
-| Media | Musik |
-| --- | --- |
-| ![Media](screenshots/03-media.png) | ![Musik](screenshots/04-musik.png) |
+Requires Windows 10/11 and an internet connection for the first install. **Node.js is not required.**
 
-## Fitur
+1. Download this repository (**Code > Download ZIP**) and extract it.
+2. Double-click `Pasang.bat`. Electron (about 100 MB) is downloaded once.
+3. Open the app from the **JZZ Game Library** shortcut on your Desktop or Start menu.
 
-- **Menu utama**: Beranda, Library, Media, Musik, Trofi, dan Statistik, lengkap dengan pintasan keyboard (panah, `Enter`, `/` untuk cari, `F` favorit).
-- **Library game** dengan tampilan ala konsol: favorit, urutan terakhir dimainkan, dan cover otomatis dari ikon game.
-- **Steam dan Epic Games**: game yang terpasang dibaca dari launcher dan dibuka lewat launcher aslinya. Aplikasi hanya membaca berkas launcher, tidak pernah menulis.
-- **Halaman Game**: info toko, DLC, trailer, screenshot, berita, dan catatan pembaruan dari API publik Steam. Hasilnya disimpan di cache supaya tetap tampil saat offline.
-- **Chat antar pemain**: satu Wi-Fi tanpa server dan tanpa kode, atau lewat internet dengan server sendiri.
-- **Media**: akses cepat ke YouTube, TikTok, Google, Twitch, YouTube Music, Discord, WhatsApp, Instagram, dan SoundCloud, dengan kotak pencarian dan riwayat terakhir dibuka.
-- **Pemutar musik**: membaca judul, artis, album, dan sampul dari MP3, FLAC, dan M4A.
-- **Perintah suara**: tombol `V` atau `Ctrl+Alt+V`.
-- **Layar pembuka** bergaya konsol dengan animasi dan musik. Bisa dimatikan di Pengaturan.
-- **Data aman**: library ditulis secara atomik, ada salinan `.bak`, dan cadangan harian untuk pemulihan otomatis jika berkas rusak.
+To update, run `Pasang.bat` again. Your library is kept.
 
-## Pasang
+To uninstall, run `Hapus.bat` in `%LOCALAPPDATA%\JZZGameLibrary`. Your library data stays in `%APPDATA%\game-library`.
 
-Butuh Windows 10/11 dan internet saat pemasangan pertama. **Node.js tidak diperlukan.**
+> Windows may show a SmartScreen warning because the installer is not digitally signed. Choose **More info > Run anyway**.
 
-1. Unduh repo ini (**Code > Download ZIP**) lalu ekstrak.
-2. Klik dua kali `Pasang.bat`. Electron (sekitar 100 MB) diunduh sekali saja.
-3. Buka lewat shortcut **JZZ Game Library** di Desktop atau menu Start.
+## Running from source (for developers)
 
-Untuk memperbarui, jalankan `Pasang.bat` lagi. Library kamu tetap aman.
-
-Untuk menghapus, jalankan `Hapus.bat` di `%LOCALAPPDATA%\JZZGameLibrary`. Data library tetap tersimpan di `%APPDATA%\game-library`.
-
-> Windows mungkin menampilkan peringatan SmartScreen karena installer tidak bertanda tangan digital. Pilih **More info > Run anyway**.
-
-## Menjalankan dari kode (untuk pengembang)
-
-Butuh [Node.js](https://nodejs.org) 18 atau lebih baru.
+Requires [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
 cd app
@@ -54,35 +44,34 @@ npm start
 
 ## Chat
 
-**Satu Wi-Fi (otomatis)**
+**Same Wi-Fi (automatic)**
 
-1. Di aplikasi: tombol chat di bar atas, lalu **Aktifkan chat**.
-2. Pilih **Satu Wi-Fi (otomatis)**, isi nama, lalu **Simpan & hubungkan**.
-3. Ulangi di laptop temanmu (Wi-Fi sama, versi aplikasi sama).
-4. Klik **+**, pilih namanya di daftar **Pemain di Wi-Fi ini**, lalu **Tambah**. Temanmu klik **Terima**.
+1. In the app, click the chat button in the top bar, then **Enable chat**.
+2. Choose **Same Wi-Fi (automatic)**, enter your name, then **Save & connect**.
+3. Repeat on your friend's laptop (same Wi-Fi, same app version).
+4. Click **+**, pick their name under **Players on this Wi-Fi**, then **Add**. Your friend clicks **Accept**.
 
-Satu laptop otomatis menjadi pusat chat. Kalau laptop itu menutup aplikasi, laptop lain menggantikannya. Saat Windows bertanya soal firewall, pilih **Izinkan akses** untuk jaringan pribadi. Wi-Fi umum sering memblokir komunikasi antar perangkat, jadi pencarian bisa gagal di sana.
+One laptop automatically becomes the chat host. If that laptop closes the app, another one takes over. When Windows asks about the firewall, choose **Allow access** for private networks. Public Wi-Fi often blocks devices from talking to each other, so discovery may fail there.
 
-**Lewat internet**
+**Over the internet**
 
-Pilih **Server sendiri (internet)** di pengaturan chat. Panduan memasang server gratis ada di [`ChatServer/README.md`](ChatServer/README.md).
+Choose **Own server (internet)** in the chat settings. A guide for hosting a free server is in [`ChatServer/README.md`](ChatServer/README.md).
 
-Semua pemain harus memakai **versi aplikasi yang sama**.
+All players must use the **same app version**.
 
-## Struktur proyek
+## Project structure
 
 ```
-app/          Aplikasi Electron (main.js, index.html, modul chat, musik, launcher)
-ChatServer/   Server chat opsional untuk chat lewat internet (hanya Node.js)
-screenshots/  Gambar tampilan untuk README
-Pasang.bat    Installer: menyalin aplikasi, mengunduh Electron, membuat shortcut
-Hapus.bat     Menghapus aplikasi dan shortcut
+app/          Electron app (main.js, index.html, chat, music, and launcher modules)
+ChatServer/   Optional chat server for chat over the internet (Node.js only)
+Pasang.bat    Installer: copies the app, downloads Electron, creates shortcuts
+Hapus.bat     Removes the app and shortcuts
 ```
 
-## Privasi
+## Privacy
 
-Library dan riwayat chat disimpan di laptop masing-masing. Chat lewat server tidak dienkripsi ujung ke ujung, jadi jangan kirim kata sandi atau data penting.
+Your library and chat history are stored on each player's own computer. Chat through a server is not end-to-end encrypted, so do not send passwords or sensitive data.
 
-## Lisensi
+## License
 
-Belum ditentukan. Tambahkan berkas `LICENSE` sebelum repo dibuat publik.
+Not set yet. Add a `LICENSE` file before making the repository public.
