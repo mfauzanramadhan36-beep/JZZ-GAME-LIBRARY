@@ -1,0 +1,284 @@
+v2.6.62 - Penghitung ukuran game sekarang memakai Rust
+- Kode Rust: folder rust/  |  Hasil jadi: app/bin/jzz-core.exe (tidak perlu pasang Rust)
+- Kalau .exe diblokir antivirus, otomatis kembali memakai cara JavaScript
+- Membangun ulang .exe (opsional): cd rust, cargo build --release, salin target\release\jzz-core.exe ke app\bin
+
+v2.6.61 - Mikrofon: bisa dipilih dan dites; suara pelan tetap dikenali
+
+v2.6.60 - Menggulir Tes Gamepad tidak lagi menggeser daftar game; model stik digambar ulang
+
+v2.6.59 - Perintah: "... di apk" hanya mencari di aplikasi; "... youtube" membuka YouTube
+
+v2.6.58 - Perintah ketik/suara: buka kode, tes gamepad, situs buatan sendiri, mulai ngoding <bahasa>
+
+v2.6.57 - Ukuran game di tab Statistik (hanya menampilkan, tidak menghapus)
+
+v2.6.56 - Tes Gamepad: model stik yang menyala dan bergerak
+
+v2.6.55 - Tes Gamepad (tombol di bilah bawah, di samping KODE)
+
+v2.6.54 - Pengaturan bergaya menu game: kategori di kiri, isi di kanan
+
+v2.6.52 - Menu logo judul di Edit (F2): pilih gambar sendiri, cari lagi, atau tulisan biasa
+
+v2.6.51 - Logo judul game otomatis (Steam, lalu Wikipedia). Klik kanan pada logo untuk kembali ke tulisan.
+
+v2.6.50 - Sampul otomatis juga untuk game di luar Steam (sumber kedua: Wikipedia)
+
+v2.6.49 - Sampul game otomatis (poster Steam, pas 2:3)
+- Hanya mengganti ikon .exe. Game yang tidak ada di Steam tetap memakai ikon.
+
+v2.6.48 - Cahaya yang mengikuti kursor tetap jalan saat Mode Game / hemat baterai
+
+v2.6.47 - Efek miring 3D dan kilau pada cover otomatis dicentang
+
+v2.6.46 - Cahaya pada cover yang mengikuti kursor dikembalikan
+
+v2.6.45 - Efek kilau dan cahaya berdenyut pada cover game yang dipilih dihapus
+
+v2.6.44 - Tampilan hasil web langsung di panel AI (desktop / ukuran HP)
+
+v2.6.43 - Buat kode dengan AI (tab Kode)
+- Ketik perintah, mis. 'buatkan web', kodenya ditulis otomatis. Perlu internet dan API key sendiri.
+
+v2.6.42 - Sampul lagu otomatis
+- Lagu tanpa sampul di menu Musik dicarikan gambarnya menurut judul dan artis (butuh internet; judul/artis dikirim ke layanan pencarian iTunes).
+
+v2.6.41 - Video latar tidak hilang lagi saat Mode Game aktif
+
+v2.6.40 - Diagnosa video latar: tekan Ctrl+Shift+D saat video hilang
+
+v2.6.39 - Video latar tidak lagi dimatikan otomatis
+- Penyebab semua latar hilang saat geser game: dua video dianggap berat, lalu semua video dimatikan.
+- Penjaga video sekarang mati secara bawaan (bisa dinyalakan lagi di Pengaturan).
+
+v2.6.38 - Video latar game tidak gampang hilang atau mati
+- Cari latar otomatis tidak lagi menghapus video yang sudah ada.
+- Trailer yang selesai diunduh tidak menimpa video yang baru kamu pilih.
+- Video yang dimatikan karena macet/berat dicoba lagi setelah 10 menit atau saat aplikasi dibuka ulang.
+- Video yang terjeda sendiri dijalankan lagi otomatis.
+
+v2.6.37 - Waktu main Roblox sekarang tercatat
+- Roblox dipantau lewat nama prosesnya (RobloxPlayerBeta.exe), jadi terhitung walau dibuka lewat pintasan, browser, atau kartu game.
+- Setelah Roblox diperbarui (folder versinya berganti), kartu game tidak lagi dianggap hilang.
+- Aplikasi harus tetap berjalan (boleh di tray) saat bermain.
+
+v2.6.36 - Ketik otomatis sekarang langsung di kartu kode (serentak). F8 mulai, Spasi jeda, Esc selesai.
+
+v2.6.35 - Ketik otomatis di tab Kode
+- F8 atau suara "mulai ngetik": kode mengetik sendiri di layar penuh. Spasi jeda, Esc keluar.
+
+v2.6.34 - Tab Kode tidak transparan lagi (wallpaper, folder, tombol, pencarian, kartu)
+
+v2.6.33 - Folder di tab Kode berwarna kuning
+
+v2.6.32 - Wallpaper di tab Kode
+- Tombol "Wallpaper": pilih gambar, GIF, atau video (MP4/WebM). Pilihan tampilan "pas" (utuh, tidak terpotong) atau "penuh".
+
+v2.6.31 - Folder di tab Kode
+- Kode dikelompokkan dalam folder (otomatis per bahasa, atau nama folder buatan sendiri lewat kolom Folder saat Edit). Isinya tampil setelah folder dibuka.
+
+v2.6.30 - Logo Media dibuat mirip ikon aslinya
+- Logo bawaan kini meniru ikon aplikasi aslinya: Discord, WhatsApp, Twitch, SoundCloud dan Claude (ubin berwarna + lambang putih), Instagram (gradasi), Google (huruf G empat warna), TikTok (hitam dengan bayangan biru dan merah), Steam (biru tua), YouTube dan YouTube Music (merah di ubin putih).
+
+v2.6.29 - Perbaikan ikon media di dock yang hilang
+- Di v2.6.28 ikon media (YouTube, TikTok, dll.) di dock Beranda ikut hilang akibat kesalahan kode. Sekarang kembali tampil, memakai logo bawaan yang tertanam, jadi tidak bergantung internet.
+
+v2.6.28 - Logo Media tidak hilang lagi
+- Penyebab: logo kartu Media dan dock diambil dari internet (server favicon Google) setiap aplikasi dibuka, tanpa cadangan. Kalau koneksi lambat, putus, atau diblokir, logonya hilang.
+- Sekarang 11 layanan bawaan (YouTube, TikTok, Google, Claude, Steam, Twitch, YouTube Music, Discord, WhatsApp, Instagram, SoundCloud) memakai logo yang tertanam di dalam aplikasi: selalu tampil, tanpa internet.
+- Situs yang kamu simpan sendiri: logonya diambil sekali lewat aplikasi lalu disimpan di disk (folder favicons di data aplikasi, diperbarui tiap 30 hari). Saat offline tetap tampil dari salinan itu.
+- Kalau pengambilan gagal, dicoba lagi otomatis (8 dtk dan 30 dtk). Di dock, huruf awal nama situs tampil dulu sampai logonya siap, jadi tidak pernah kosong.
+
+v2.6.27 - Tab Kode: simpanan potongan kode pribadi
+- Tab baru "Kode" di bar atas (setelah Statistik), plus tombol "KODE" di dock Beranda tepat di samping JZZ PERFORMANCE. Bisa juga lewat palet perintah (Ctrl+K): "Buka simpanan Kode" / "Tambah kode baru".
+- Simpan kode dengan judul, bahasa, dan warna label (8 pilihan). Kode ditampilkan dengan sintaks berwarna (JavaScript/TypeScript, Python, HTML, CSS, SQL, Bash, C#, C++, Java, PHP, Lua, JSON).
+- Tombol "Salin" menyalin kode asli apa adanya ke clipboard. Ada Edit, Hapus (klik dua kali untuk konfirmasi), cari di judul dan isi kode, serta filter per bahasa.
+- Saat mengetik: Tab menyisipkan indentasi, Ctrl+Enter menyimpan. Bahasa ditebak otomatis saat menempel kode ke form kosong.
+- Ekspor/Impor JSON untuk cadangan dan pindah komputer. Catatan: kode disimpan di data aplikasi (bukan di file cadangan library harian), jadi sesekali tekan Ekspor.
+- Ctrl+Panah dan LB/RB gamepad kini ikut berpindah ke tab Kode.
+
+v2.6.26 - Daftar game yang dihapus lebih mudah ditemukan
+- Tombol baru "Game yang dihapus" di bagian atas Statistik (di sebelah Ekspor ke CSV): sekali klik langsung menggulir ke daftarnya dengan filter "Sudah dihapus" aktif.
+- Kartu "Game yang pernah ditambahkan" dipindah ke atas "Riwayat sesi" (sebelumnya paling bawah dan terdorong jauh oleh daftar sesi yang panjang).
+- Palet perintah (Ctrl+K atau tombol cari) punya perintah "Lihat game yang dihapus".
+
+v2.6.25 - Waktu main game yang dihapus tidak hilang
+- Saat sebuah game dihapus dari library, waktu mainnya, jumlah dibuka, catatan harian, dan riwayat sesinya tetap tersimpan dan terus dihitung di Statistik: "Paling sering dimainkan" (diberi keterangan "sudah dihapus"), total waktu bermain, grafik 7 hari dan 4 minggu, serta Riwayat sesi. Trofi juga tetap menghitungnya.
+- "Tambahkan lagi" di kartu "Game yang pernah ditambahkan" mengembalikan waktu main ke game itu.
+- Game yang dihapus sebelum versi ini hanya punya data sebatas isi cadangan harian terakhir (waktu main sampai saat cadangan dibuat). Dihapus lebih dari seminggu lalu = tidak bisa dipulihkan.
+- Pada game yang dihapus lewat versi ini, datanya lengkap.
+
+v2.6.24 - Statistik: daftar game yang pernah ditambahkan
+- Kartu baru di tab Statistik, "Game yang pernah ditambahkan": semua game yang pernah masuk ke library, lengkap dengan tanggal ditambahkan, lama dimainkan, dan status (Masih di library / Dihapus tanggal ...). Ada filter Semua, Sudah dihapus, Masih ada, dan kotak cari.
+- Game yang dihapus mulai sekarang tercatat otomatis. Tombol "Tambahkan lagi" memasukkannya kembali ke library, "Lupakan" membuang catatannya.
+- Game yang dihapus SEBELUM versi ini dipulihkan dari file cadangan harian (folder backups, tujuh hari terakhir). Untuk yang itu tanggal hapusnya tidak diketahui, jadi tertulis "terakhir terlihat ...". Game yang sudah terhapus lebih dari seminggu lalu tidak bisa dipulihkan namanya.
+- Catatan disimpan di file terpisah (gamehistory.json) sehingga menghapus game tidak menghapus riwayatnya.
+
+v2.6.23 - Logo Visual Studio Code diperbaiki
+- Kartu Visual Studio Code kini memakai logo VS Code asli (pita biru) di ubin putih, sama seperti kartu lain. Sebelumnya memakai ikon kurung biasa atau ikon kecil dari internet yang tidak jelas.
+- Logo tertanam di aplikasi, jadi tampil tajam di kartu dan di dock tanpa internet.
+
+v2.6.22 - Steam di Media
+- Kartu baru "Steam" di tab Media (store.steampowered.com), dibuka di dalam aplikasi; login Steam tersimpan. Perintah: "open Steam", "cari game balap di Steam".
+- Ini toko web Steam, bukan aplikasi Steam di komputer.
+
+v2.6.21 - Visual Studio Code di Media
+- Kartu baru "Visual Studio Code" di tab Media (vscode.dev), dibuka di dalam aplikasi. Perintah suara/ketik: "open visual studio", "buka vs code".
+- Ini versi web (vscode.dev), bukan Visual Studio yang terpasang di komputer. Membuka folder dari komputer lewat versi web bergantung pada izin akses file di tampilan Media.
+
+v2.6.20 - Blokir iklan di tampilan Media
+- Tiga lapis untuk YouTube: (1) permintaan ke jaringan iklan (DoubleClick, Google Ads, dan sejenisnya) dibatalkan; (2) data iklan dibuang dari respons pemutar sebelum dipakai; (3) sisa iklan di pemutar disembunyikan, dilewati (tombol Lewati diklik otomatis), atau dipercepat sampai habis dengan suara dibisukan sementara.
+- Banner iklan di beranda, hasil pencarian, dan samping video disembunyikan. Pencarian Google dan situs lain di Media ikut terbebas dari jaringan iklan umum.
+- Bisa dimatikan di Pengaturan > Bermain > "Blokir iklan di tampilan Media" (berlaku saat Media dibuka ulang).
+- Catatan: YouTube rutin mengubah sistemnya, jadi sewaktu-waktu iklan bisa lolos atau muncul peringatan pemblokir iklan. Kabari kalau terjadi, polanya bisa disesuaikan.
+- Hanya berlaku di tampilan Media dalam aplikasi, bukan di Chrome.
+
+v2.6.19 - Sapaan suara hanya lewat tombol pintasan
+- "Aplikasi sudah saya buka, Tuan Muda." sekarang hanya terdengar saat kamu memakai tombol pintasan (Ctrl+Alt+J atau kombinasi yang kamu pilih). Membuka lewat shortcut biasa, ikon tray, atau Pasang.bat tidak lagi bersuara.
+- Supaya itu bisa dibedakan, tombol pintas keyboard dipindah ke shortcut khusus "Pintasan JZZ Game Library" di Start Menu (folder JZZ Game Library), yang menjalankan aplikasi dengan --hotkey. Shortcut utama di Desktop dan Start Menu tidak lagi punya tombol pintas; aplikasi merapikannya sendiri saat dibuka.
+- Saat aplikasi sudah berjalan, tombol pintasan membawanya ke depan sambil menyapa. Saat tertutup, tombol yang sama menjalankannya sambil menyapa.
+- Masih bisa dimatikan di Pengaturan > Bermain.
+
+v2.6.18 - Sapaan suara saat aplikasi dibuka
+- Setiap aplikasi dibuka terdengar "Aplikasi sudah saya buka, Tuan Muda." dengan suara Indonesia yang jelas. Sapaan yang sama juga terdengar saat jendela dibawa ke depan dari tray atau dengan tombol pintasan (Ctrl+Alt+V untuk perintah suara tidak ikut menyapa).
+- Suara disimpan di komputer setelah pertama kali diambil, jadi berikutnya langsung terdengar dan tetap jelas tanpa internet. Pertama kali butuh internet; tanpa itu dipakai suara Windows.
+- Bisa dimatikan di Pengaturan > Bermain > "Sapaan suara saat aplikasi dibuka".
+
+v2.6.17 - Tombol keyboard untuk membuka aplikasi
+- Tekan Ctrl+Alt+J dari mana saja untuk membuka atau membawa aplikasi ke depan. Kalau aplikasi sudah tertutup, tombol yang sama MENJALANKAN aplikasinya (tombol pintas dipasang pada shortcut "JZZ Game Library" di Desktop dan Start Menu oleh Pasang.bat, dan diperbarui otomatis oleh aplikasi).
+- Kombinasi bisa diganti di Pengaturan: klik tombolnya, lalu tekan kombinasi baru (Ctrl+Alt atau Ctrl+Shift, ditambah satu huruf, angka, atau F1-F12). Esc membatalkan. Shortcut Desktop dan Start Menu ikut diperbarui.
+- Catatan: shortcut yang kamu pindahkan ke folder lain tidak ikut diperbarui, dan program lain yang sudah memakai kombinasi yang sama bisa menang.
+
+v2.6.16 - Claude ada di Media
+- Kartu baru "Claude" di tab Media (claude.ai), dibuka di dalam aplikasi seperti situs lainnya. Login tersimpan; kartunya juga ikut di dock.
+- Perintah suara/ketik: "open Claude", "buka claude", dan "tanya Claude apa itu API" (pertanyaan langsung terisi di kotak obrolan Claude).
+
+v2.6.15 - Ketik apa saja, semuanya jalan
+- Di panel suara, teks apa pun yang diketik kini selalu dijalankan, tidak ada lagi "Perintah tidak dikenal". Urutannya: perintah tetap (open Library, play music, dst) > nama game > situs + pencarian > alamat situs (detik.com dibuka langsung) > teks bebas.
+- Teks bebas ("makasih tuhan", "kucing lucu") otomatis dicari dan hasil pertamanya diputar di YouTube. Bisa diganti ke Google di Pengaturan > Bermain > "Teks bebas yang bukan perintah dicari di".
+- Ucapan lewat mikrofon yang tidak cocok perintah mana pun ditampilkan sebagai pilihan konfirmasi ("Maksudmu: Memutar ... di YouTube?") supaya suara bising tidak memutar sembarang hal.
+
+v2.6.14 - Ketik atau ucapkan apa saja, langsung diputar
+- Susunan kalimat bebas: "buka youtube lagu makasih tuhan", "buka lagu makasih tuhan di yutub", "putar lagu X", "tonton video kucing lucu", "buka youtube dan putar lagu Dewa 19", "buka google resep nasi goreng".
+- Kata buka/putar/tonton (atau tanpa kata kerja) langsung membuka dan memutar hasil pertama di dalam aplikasi: YouTube (video pertama), Google (hasil pertama), TikTok (video pertama), Spotify (tombol putar hasil teratas, tergantung login).
+- Kata cari/search hanya menampilkan daftar hasil pencarian.
+- Lagu atau video tanpa menyebut situs ("putar lagu X") otomatis dicari di YouTube.
+- Video di tampilan Media boleh langsung main tanpa klik dulu.
+
+v2.6.13 - Judul Pengaturan ikut bergulir
+- Judul "Pengaturan" tidak lagi menempel di atas saat digulir (pita hitamnya ikut hilang). Judul bergulir bersama isi seperti biasa.
+
+v2.6.12 - Judul Pengaturan tidak lagi tembus
+- Judul "Pengaturan" yang menempel di atas kini berwarna penuh (tidak transparan), jadi tulisan dan tombol yang digulir tidak terlihat samar di belakangnya. Ujung bawahnya memudar halus. Warna mengikuti tema (Malam, AMOLED, Senja).
+
+v2.6.11 - Pencarian teks bebas lewat suara
+- Ucapkan teks apa saja diikuti nama situs: "buka lagu Dewa 19 di YouTube", "putar musik santai di YouTube", "cari resep nasi goreng di Google". Hasil pencarian dibuka di dalam aplikasi.
+- Situs yang didukung: YouTube, Google, Spotify, TikTok, Netflix, GitHub. Lafal yang meleset ("yutub") tetap dikenali.
+- "cari ..." tanpa menyebut situs otomatis mencari di Google.
+- Kotak ketik di panel suara memakai pengurai yang sama.
+
+v2.6.10 - Jawaban suara berbahasa Indonesia
+- Jawaban "Baik, Tuan Muda. Saya buka YouTube." kini diucapkan dengan suara Indonesia asli (butuh internet; kalimat yang sama berikutnya diputar dari memori). Tidak lagi dieja huruf satu per satu.
+- Tanpa internet, dipakai suara Windows (suara Indonesia bila terpasang).
+
+v2.6.9 - Situs dibuka di dalam aplikasi + jawaban suara
+- Perintah suara seperti "open YouTube", "open Spotify", "open Discord", dan "cari ... di YouTube" kini membuka situsnya di dalam aplikasi (tampilan Media), tidak lagi di Chrome. Tombol Kembali dan Muat ulang ada di bar atas; F10 atau Esc menutup.
+- Setiap perintah dijawab dengan suara, misalnya "Baik, Tuan Muda. Saya buka YouTube.", lalu perintahnya dijalankan. Memakai suara Indonesia Windows bila terpasang (Pengaturan Windows > Waktu & bahasa > Ucapan). Bisa dimatikan di Pengaturan > Bermain.
+- Membuka mikrofon saat tampilan web sedang terbuka menutup tampilan web itu supaya panel suara terlihat.
+
+v2.6.8 - Perintah suara lebih mudah terdeteksi
+- Pencocokan toleran lafal: "open yutub", "open utube", "opan youtube", "buka yutub", "open libry" kini tetap dikenali (YouTube, Library, Spotify, nama game, dan lainnya).
+- Kalau hasil pertama belum cocok, rekaman yang sama dicoba lagi otomatis dengan bahasa Inggris, lalu Indonesia, lalu terjemahan (tebakan bahasa otomatis sering meleset untuk ucapan pendek).
+- Perekaman: ambang suara tidak lagi naik kalau kamu langsung bicara setelah bunyi bip, ucapan pelan lebih terdengar, awal kata tidak terpotong, dan jeda bicara boleh sampai 1,3 detik.
+- Kalau tidak ada suara terdengar, aplikasi mendengarkan sekali lagi otomatis.
+- Pengenalan Whisper memakai beam 3 (lebih akurat untuk ucapan pendek).
+
+v2.6.7 - Panel Pengaturan tidak lagi terpotong
+- Pemilih panjang (mis. Mesin pengenal suara) dulu melebarkan isi panel sehingga sisi kiri teks terpotong; kini lebarnya dibatasi dan teks label membungkus rapi.
+- Judul "Pengaturan" menempel di atas saat daftar digulir; jarak antar bagian dirapikan.
+
+v2.6.6 - Perbaikan "Mesin suara gagal dipasang"
+- Mesin suara kini diekstrak langsung oleh aplikasi (tidak lagi lewat PowerShell Expand-Archive yang sering gagal di sebagian Windows).
+- Hanya berkas yang dibutuhkan yang dipasang; kalau antivirus menghapusnya, aplikasi memberi tahu dengan pesan yang jelas.
+- Unduhan yang rusak dibuang dan diulang dari awal otomatis.
+
+v2.6.5 - Perintah suara semua bahasa
+- Perintah suara kini memakai Whisper (berjalan di komputermu, offline, tanpa akun atau kunci API): mengenali sekitar 99 bahasa dan menebak bahasa yang diucapkan otomatis.
+- Pertama kali dipakai, mesin (±8 MB) dan model suara (±150 MB) diunduh sekali saja; unduhan yang terputus dilanjutkan. Setelah itu tidak butuh internet.
+- Kalau ucapan bukan perintah yang dikenal (mis. bahasa Jepang), Whisper menerjemahkannya ke bahasa Inggris lalu dicoba lagi.
+- Cukup menyebut nama game/tujuan tanpa kata kerja: kamu diminta konfirmasi dulu. "GTA V", "GTA 5", dan "GTA five" dianggap sama.
+- Pengaturan > Bermain > Mesin pengenal suara: Semua bahasa cepat (base), Semua bahasa lebih akurat (small, ±470 MB), atau Bawaan Windows.
+- Kalau mesin belum bisa diunduh (offline), otomatis memakai pengenal bawaan Windows. Rekaman suara dihapus otomatis setelah diproses.
+- Butuh Microsoft Visual C++ Redistributable (x64); kalau belum ada, aplikasi membuka halaman unduhannya.
+
+v2.6.4 - Perintah suara lebih mudah terdeteksi
+- Status "Mendengarkan" kini baru muncul saat mesin benar-benar siap (sebelumnya muncul lebih dulu, jadi ucapan pertama sering hilang).
+- Mendengarkan dimulai setelah animasi pembuka selesai, dan persiapan berjalan selama animasi.
+- Ambang penolakan Windows diturunkan: ucapan beraksen atau kurang jelas tidak lagi langsung dibuang; kalau kurang yakin, kamu diminta memilih.
+- Musik aplikasi dijeda saat mendengarkan supaya tidak masuk ke mikrofon, lalu lanjut otomatis.
+- Jeda antar kata lebih longgar (1 detik) dan batas diam awal 10 detik.
+- Kalau suara terdengar tapi belum dikenali, aplikasi mendengarkan sekali lagi otomatis.
+- Pengenal suara tetap hangat 2,5 menit setelah panel ditutup, jadi pembukaan berikutnya jauh lebih cepat; mikrofon default dibaca ulang tiap kali.
+
+v2.6.3 - Trailer YouTube untuk game di luar Steam
+- Tab "Video stok (Pexels)" diganti "Trailer game (YouTube)". Tidak perlu kunci API lagi.
+- Aplikasi mencari "<nama game> official trailer" di YouTube dan hanya menampilkan judul yang memuat nama game.
+- Kalau game tidak ada di Steam, pencarian otomatis pindah ke YouTube.
+- Pertama kali dipakai, aplikasi mengunduh komponen yt-dlp (+ Deno) sekali saja (sekitar 60 MB, butuh internet). Berikutnya langsung jalan.
+- Kualitas unduhan mengikuti pilihan (480p/720p/1080p). Video dipasang tanpa suara sebagai latar.
+
+v2.6.2 - Waktu main game yang punya launcher
+- Game .exe yang membuka launcher dulu (launcher membuka game lalu menutup dirinya) sekarang tetap tercatat sampai game aslinya ditutup.
+- Yang dipantau: proses yang dibuka, semua proses turunannya, dan proses lain dari folder game.
+- Berlaku juga untuk mode Administrator dan game yang dibuka lewat Steam/Epic.
+- Kalau daftar proses gagal dibaca, aplikasi tidak lagi menganggap game sudah berhenti.
+
+PASANG
+1. Ekstrak zip ini, lalu klik dua kali Pasang.bat
+2. Pertama kali butuh internet (mengunduh Electron, sekitar 100 MB, satu kali saja)
+3. Setelah selesai, buka lewat shortcut "JZZ Game Library" di Desktop atau menu Start
+
+Butuh Node.js. Kalau belum ada, Pasang.bat mencoba memasangnya otomatis lewat winget.
+Hapus: jalankan Hapus.bat di C:\Users\<nama>\AppData\Local\JZZGameLibrary
+
+===== Panduan fitur =====
+
+CARA PAKAI
+
+1. Klik dua kali  shortcut JZZ Game Library
+   (pertama kali agak lama karena mengunduh Electron)
+
+2. CHAT SATU WI-FI (tanpa server, tanpa kode)
+   - Di aplikasi: tombol chat di bar atas > Aktifkan chat
+   - Pilih "Satu Wi-Fi (otomatis)", isi Nama, foto profil boleh dikosongkan, klik Simpan & hubungkan
+   - Lakukan hal yang sama di laptop temanmu (Wi-Fi yang sama, versi aplikasi sama)
+   - Klik tombol + : nama temanmu muncul di daftar "Pemain di Wi-Fi ini", klik Tambah
+   - Temanmu klik Terima, lalu kalian bisa chat
+
+   Catatan:
+   - Satu laptop otomatis jadi "pusat chat". Kalau laptop itu menutup aplikasi, laptop lain menggantikan.
+     Chat yang sedang berjalan terputus sebentar lalu tersambung lagi sendiri.
+   - Saat pertama kali, Windows bertanya soal firewall: pilih "Izinkan akses" (Jaringan pribadi).
+   - Wi-Fi umum (kafe, sekolah, hotspot publik) sering memblokir perangkat saling berkomunikasi,
+     jadi pencarian bisa gagal di sana. Di Wi-Fi rumah biasanya aman.
+
+3. CHAT LEWAT INTERNET (opsional)
+   Pilih "Server sendiri (internet)" di pengaturan chat. Butuh server online; lihat ChatServer/README.md.
+
+4. PERINTAH SUARA (tombol V atau Ctrl+Alt+V)
+   - Lingkaran mikrofon membesar mengikuti volume suaramu, jadi kelihatan apakah mikrofon menangkap suara.
+   - Kalau tidak terdengar, aplikasi menjelaskan sebabnya dan menyediakan tombol untuk membuka pengaturan
+     mikrofon / suara Windows (Privasi > Mikrofon harus mengizinkan aplikasi desktop).
+   - Kamu selalu bisa mengetik perintah di kotak bawah.
+
+5. LAYAR PEMBUKA
+   Saat aplikasi dibuka tampil animasi pembuka bergaya konsol: pita cahaya bergelombang, partikel, logo JZZ, dan musik pembuka.
+   Tekan tombol apa saja atau klik untuk melewati. Pengaturan > "Intro" menyalakan atau mematikan layar ini,
+   dan "Suara pembuka (musik intro)" mengatur suaranya.
+
+
+===== MEMBUAT SETUP & APLIKASI MANDIRI =====
+Jalankan Bangun-Setup.bat (butuh Node.js + internet sekali). Hasil di folder "Hasil":
+ - JZZ_GameLibrary_Setup_<versi>.exe : installer biasa (Next > Install), tanpa Node/Electron lagi
+ - Hasil\win-unpacked\JZZ Game Library.exe : aplikasi mandiri beserta dll, bisa dibuka langsung / dibawa pakai flashdisk
