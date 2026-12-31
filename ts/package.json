@@ -1,0 +1,6 @@
+{
+  "name": "jzz-ts",
+  "private": true,
+  "scripts": { "build": "tsc -p ." },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "^22" }
+}

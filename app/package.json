@@ -1,0 +1,62 @@
+{
+  "name": "game-library",
+  "version": "2.27.0",
+  "description": "Library game bergaya PlayStation (v2.0 Natural)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "bangun": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "author": "Fauzan Ramadhan",
+  "build": {
+    "appId": "com.jzz.gamelibrary",
+    "productName": "JZZ Game Library",
+    "copyright": "JZZ",
+    "directories": {
+      "output": "../Hasil"
+    },
+    "asar": true,
+    "asarUnpack": [
+      "bin/**"
+    ],
+    "files": [
+      "**/*",
+      "!node_modules/electron/**",
+      "!node_modules/electron-builder/**"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "JZZ_GameLibrary_Setup_${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "JZZ Game Library",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "language": "1057"
+    }
+  }
+}
