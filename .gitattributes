@@ -8,3 +8,6 @@
 *.hpp linguist-language=C++
 *.bat linguist-language=Batchfile
 *.sql linguist-language=SQL linguist-detectable
+app/*.js linguist-generated
+app/main.js -linguist-generated
+app/vendor/** linguist-vendored
