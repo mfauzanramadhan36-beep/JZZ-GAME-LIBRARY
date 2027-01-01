@@ -1,8 +1,10 @@
 *.js linguist-language=JavaScript
 *.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
 *.html linguist-language=HTML
 *.css linguist-language=CSS
 *.rs linguist-language=Rust
 *.cpp linguist-language=C++
 *.hpp linguist-language=C++
 *.bat linguist-language=Batchfile
+*.sql linguist-language=SQL linguist-detectable
