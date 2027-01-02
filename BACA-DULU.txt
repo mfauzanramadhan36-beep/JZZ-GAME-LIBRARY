@@ -1,3 +1,67 @@
+v2.81.0 - TypeScript diperbanyak: istirahat (pengingat istirahat) dipisah dari main.js, sumber di ts/src
+v2.80.0 - Menu klik kanan dirapikan: pilihan dikelompokkan menjadi Atur game, Isi folder game, Periksa game, dan Info PC
+v2.79.0 - Rust diperbanyak: klik kanan game > Cek 32/64-bit (rust/src/arsitektur.rs), jzz-core.exe dibangun ulang
+v2.78.0 - TypeScript diperbanyak: cariexe (pencari file .exe game) dipisah dari main.js, sumber di ts/src
+v2.77.0 - TypeScript diperbanyak: cadangan (ekspor, impor, cadangan harian) dipisah dari main.js, sumber di ts/src
+v2.76.0 - TypeScript diperbanyak: peluncuran (kompatibilitas dan administrator) dipisah dari main.js, sumber di ts/src
+v2.75.0 - TypeScript diperbanyak: pintasan (tombol pintas global) dipisah dari main.js, sumber di ts/src
+v2.74.0 - Perbaikan Hades II: folder kerja ditetapkan ke folder game (mengatasi error GamePadModels.sjson)
+v2.73.0 - Hades II dibuka lewat Windows Explorer (seperti klik dua kali) untuk mengatasi pesan "Script modification detected"
+v2.72.0 - TypeScript diperbanyak: media (tampilan Media dan pemblokir iklan) dipisah dari main.js, sumber di ts/src
+v2.71.0 - TypeScript diperbanyak: alat (ruang disk, info PC, laporan folder, ukuran game) dipisah dari main.js, sumber di ts/src
+v2.70.0 - TypeScript diperbanyak: sesi (pelacak waktu main) dipisah dari main.js, sumber di ts/src
+v2.69.0 - TypeScript diperbanyak: latar (latar, sampul, dan logo otomatis) dipisah dari main.js, sumber di ts/src
+v2.68.0 - TypeScript diperbanyak: pustaka (lagu dan sampul album) dipisah dari main.js, sumber di ts/src
+v2.67.0 - TypeScript diperbanyak: videocari (cari dan unduh trailer) dan galeri (screenshot per game) dipisah dari main.js, sumber di ts/src
+v2.66.0 - TypeScript diperbanyak: playlist dipisah dari main.js, sumber di ts/src
+v2.65.0 - TypeScript diperbanyak: lyrics (urutan pencarian lirik) dipisah dari main.js, sumber di ts/src
+v2.64.0 - TypeScript diperbanyak: shotfind (pencari screenshot) dipisah dari main.js, sumber di ts/src
+v2.63.0 - C++ diperbanyak: klik kanan game > Cek controller (cpp/controller.hpp), jzz-proc.exe dibangun ulang
+v2.62.0 - TypeScript diperbanyak: steamprice (harga dan diskon Steam) dipisah dari main.js, sumber di ts/src
+v2.61.0 - TypeScript diperbanyak: cloud (cadangan ke folder cloud) dipisah dari main.js, sumber di ts/src
+v2.60.0 - TypeScript diperbanyak: tts (suara jawaban Indonesia) dipisah dari main.js, sumber di ts/src
+v2.59.0 - TypeScript diperbanyak: voice (perintah suara Windows) dipisah dari main.js, sumber di ts/src
+v2.58.0 - React: Laporan SQL ditulis ulang dengan React + TSX (ts/src/sqlui.tsx, pustaka di app/vendor)
+v2.57.0 - C++ diperbanyak: klik kanan game > Kartu grafis, Lama PC menyala (cpp/gpu.hpp, cpp/uptime.hpp), jzz-proc.exe dibangun ulang
+v2.56.0 - SQL: tab Statistik > Laporan SQL (skema dan kueri di app/sql, sumber di ts/src). Jalankan Pasang.bat lagi untuk memasang sql.js
+v2.55.0 - TypeScript diperbanyak: perf (pemantau sistem) dipisah dari main.js, sumber di ts/src
+v2.54.0 - TypeScript diperbanyak: weblyrics (lirik online) dipisah dari main.js, sumber di ts/src
+v2.53.0 - TypeScript diperbanyak: compat (mode kompatibilitas) dan gmpower (rencana daya Mode Game) dipisah dari main.js, sumber di ts/src
+v2.52.0 - TypeScript diperbanyak: manifest (trailer DASH/HLS) dan lhm (sensor) dipisah dari main.js, sumber di ts/src
+v2.51.0 - main.js mulai dipecah: cloudfind dan locallyrics jadi modul TypeScript (ts/src)
+v2.50.0 - TypeScript diperbanyak: chatserver (server chat), sumber di ts/src
+v2.49.0 - TypeScript diperbanyak: chat (chat antar pemain), sumber di ts/src
+v2.48.0 - TypeScript diperbanyak: music (tag lagu dan pindai folder), sumber di ts/src
+v2.47.0 - TypeScript diperbanyak: preload (jembatan tampilan dan proses utama), sumber di ts/src
+v2.46.0 - TypeScript diperbanyak: launchers (impor Steam/Epic, pelacak waktu main), sumber di ts/src
+v2.45.0 - TypeScript diperbanyak: stt (pengenal suara), sumber di ts/src
+v2.44.0 - Rust: pencarian folder cloud (OneDrive, Dropbox, Google Drive) dipindah ke Rust (rust/src/cloud.rs)
+v2.43.0 - Rust: pembacaan lirik lokal (.lrc/.txt) dipindah ke Rust (rust/src/locallyrics.rs)
+v2.42.0 - Rust: judul/artis dari nama berkas lagu dipindah ke Rust (rust/src/filename.rs), jzz-core.exe dibangun ulang
+v2.41.0 - C++ diperbanyak: cek refresh rate layar (cpp/display.hpp), jzz-proc.exe dibangun ulang
+v2.40.0 - TypeScript diperbanyak: hub (Halaman Game), sumber di ts/src
+v2.39.0 - TypeScript diperbanyak: commands, youtube (sumber di ts/src)
+v2.38.0 - TypeScript diperbanyak: adblock-preload, aiui, mictest, gamepadtest (sumber di ts/src)
+v2.37.0 - Rust: penyusun judul/artis untuk pencarian lirik online dipindah ke Rust
+
+v2.36.0 - Rust: info pemasangan di Halaman Game (versi, ukuran, pembaruan) dipindah ke Rust
+
+v2.35.0 - Rust: impor lagu membaca 20 lagu per panggilan
+
+v2.34.0 - Rust: pembaca info lagu (judul, artis, lirik, sampul) dipindah ke Rust; JavaScript lama jadi cadangan
+
+v2.33.0 - Rust: tes otomatis ditambah (jalankan: cd rust, cargo test)
+
+v2.32.0 - Rust: klik kanan game > Folder terbesar, Cek folder bermasalah
+
+v2.31.0 - Rust: klik kanan game > Berkas terbaru, Catat kondisi folder, Cek perubahan
+
+v2.30.0 - TypeScript diperbanyak: songart, settingsui, aicode, steamcover, lan (sumber di ts/src, bangun: cd ts, npm install, npm run build)
+
+v2.29.0 - C++ diperbanyak: klik kanan game > Info PC, Pemakai RAM, Baterai & daya
+
+v2.28.0 - Rust diperbanyak: klik kanan game > Rincian isi folder, Berkas sisa, Berkas kembar; daftar cadangan cloud dibaca Rust
+
 v2.6.62 - Penghitung ukuran game sekarang memakai Rust
 - Kode Rust: folder rust/  |  Hasil jadi: app/bin/jzz-core.exe (tidak perlu pasang Rust)
 - Kalau .exe diblokir antivirus, otomatis kembali memakai cara JavaScript
